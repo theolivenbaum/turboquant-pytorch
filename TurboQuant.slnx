@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/TurboQuant.Benchmarks/TurboQuant.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/TurboQuant/TurboQuant.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TurboQuant.Tests/TurboQuant.Tests.csproj" />
+  </Folder>
+</Solution>

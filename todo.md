@@ -1,0 +1,7 @@
+- [x] Implement Math / MathNet.Numerics integrations for matrix operations (QR decomposition).
+- [x] Port `lloyd_max.py` to precompute or compute codebooks.
+- [x] Port `turboquant.py` core functionality (TurboQuantMSE, TurboQuantProd, TurboQuantKVCache).
+- [x] Port `compressors.py`.
+- [x] Create unit tests matching `test_turboquant.py`.
+- [x] Implement Sift1M downloader.
+- [x] Create benchmark project using BenchmarkDotNet on Sift1M dataset.
